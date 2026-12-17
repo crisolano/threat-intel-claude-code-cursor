@@ -10,9 +10,9 @@
 
 | Archivo | Descripción |
 |---|---|
-| `index.html` / `threat-intel-report-claude-code-cursor.html` | Informe web autocontenido (tipografías incrustadas, sin dependencias externas): índice desplegable, filtro de IOC y botón para copiar las consultas KQL. |
+| `threat-intel-report-claude-code-cursor.html` | Informe interactivo y autocontenido: funciona sin conexión, tiene navegación lateral, filtro de IOC y botón para copiar las consultas KQL. |
 | `threat-intel-report-claude-code-cursor.pdf` | Versión editorial en PDF (21 páginas), con portada, índice y numeración. |
-| `assets/` | Diagramas originales en SVG: ilustración alternativa de portada, cadena de suministro, cadena de ataque, línea de tiempo, matriz ATT&CK, arquitectura SOC y dashboard de riesgo. |
+| `assets/` | Diagramas originales en SVG: portada, cadena de suministro, cadena de ataque, línea de tiempo, matriz ATT&CK, arquitectura SOC y dashboard de riesgo. |
 | `LINKEDIN.md` | Publicación para LinkedIn. |
 
 ## Resumen
